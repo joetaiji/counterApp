@@ -70,6 +70,10 @@
     outline-offset: 2px;
   }
 
+  &:not(.is-reset) {
+    font-size: 28px;
+  }
+
   &.is-plus {
     color: #fff;
     background: #4f5df5;

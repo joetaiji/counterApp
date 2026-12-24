@@ -13,7 +13,7 @@ function App() {
     setCount(0)
   }
   const onClickButton = (value) => {
-    setCount(count + value)
+    setCount(Math.max(0, count + value))
   }
 
   return (    
