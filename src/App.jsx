@@ -9,20 +9,23 @@ import { useState } from 'react'
 function App() {  
   const [count, setCount] = useState(0)
 
+  const onClickReset = () => {
+    setCount(0)
+  }
   const onClickButton = (value) => {
     setCount(count + value)
   }
 
   return (    
-    <div className="App">
-      <h1>Simple Counter</h1>
+    <main className="app">
+      <h1 className="app-title">Simple Counter</h1>
       <section>
         <Viewer count={count} />
       </section>
       <section>
-        <Controller onClickButton={onClickButton} />
-      </section>    
-    </div>
+        <Controller onClickButton={onClickButton} onClickReset={onClickReset} />
+      </section>
+    </main>
   )
 }
 
